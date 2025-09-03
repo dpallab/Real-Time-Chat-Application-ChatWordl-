@@ -24,12 +24,6 @@ A **real-time chat application** built with the **MERN stack** (MongoDB, Express
 
 ---
 
-## 📷 Screenshots
-
-> _Add your app screenshots here_ (login page, chat screen, user sidebar, etc.)
-
----
-
 ## ⚙️ Installation & Setup
 
 Clone the repository and follow the steps:
@@ -55,7 +49,7 @@ JWT_SECRET=your_secret_key
 PORT=5000
 
 # 6️⃣ Run the backend server
-npm start
+nodemon index.js
 
 # 7️⃣ Run the frontend (in a new terminal)
 npm run dev
